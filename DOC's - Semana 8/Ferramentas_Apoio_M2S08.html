@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ferramentas de apoio · Semana 8</title><style>
+:root{--navy:#1b4f72;--navy-d:#123049;--zebra:#eef4f8}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#1f2933;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.6}
+main{max-width:980px;margin:auto;padding:28px 34px}
+h1{color:var(--navy);text-align:center;font-size:27px;margin:0 0 4px;line-height:1.25}
+.sub{text-align:center;font-weight:bold;font-size:15.5px;margin:0 0 14px}
+.meta{font-size:12.8px;color:#37474f;border-bottom:1px solid #cfd8dc;padding-bottom:14px}
+h2{background:var(--navy);color:#fff;padding:9px 16px;border-radius:4px;font-size:17px;margin:30px 0 14px;break-after:avoid}
+h3{color:var(--navy-d);border-bottom:2px solid var(--navy);padding-bottom:4px;font-size:15.5px;margin:24px 0 10px;break-after:avoid}
+.arquivo{margin:0 0 8px;break-after:avoid}
+pre{background:#1e1e1e;color:#f8f8f2;padding:12px 14px;border-radius:6px;font-size:11.8px;line-height:1.5;white-space:pre-wrap;word-break:break-word}
+code{font-family:Consolas,Menlo,monospace}
+:not(pre)>code{background:var(--zebra);color:var(--navy-d);padding:1px 5px;border-radius:3px;font-size:12.6px}
+.nota,.atencao,.ok{border-left:5px solid var(--navy);border-radius:4px;padding:10px 14px;margin:12px 0;background:#eaf2f8;break-inside:avoid}
+.atencao{background:#fff3cd;border-color:#b26a00}
+.ok{background:#e8f5e9;border-color:#2e7d32}
+.titulo{display:block;margin-bottom:2px}
+table{width:100%;border-collapse:collapse;margin:10px 0 18px;font-size:12.8px}
+th{background:var(--navy);color:#fff;text-align:left;padding:7px 10px}
+td{padding:7px 10px;border-bottom:1px solid #dfe5e8;vertical-align:top}
+tr:nth-child(even) td{background:var(--zebra)}
+tr{break-inside:avoid}
+figure{margin:14px 0;text-align:center;break-inside:avoid}
+figure img{max-width:100%;border:1px solid #cfd8dc;border-radius:8px}
+figcaption{font-size:12.4px;color:#455a64;margin-top:4px}
+footer{margin-top:34px;border-top:1px solid #cfd8dc;padding-top:10px;font-size:11.5px;color:#546e7a;text-align:center}
+@media(max-width:600px){main{padding:18px 16px}table{display:block;overflow-x:auto}}
+@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}main{max-width:none;padding:0}}
+</style></head>
+<body><main><h1>Ferramentas de apoio · Semana 8</h1><p class="sub">Comandos, ferramentas, documentação e glossário</p><p class="meta">Módulo 2 · Semana 8 · Para revisar antes ou depois da aula.</p>
+<h2>0. Versões e ambiente</h2><table><thead><tr><th scope="col">Item</th><th scope="col">Como conferir</th></tr></thead><tbody><tr><td>Node.js</td><td><code>node --version</code> (Angular 22 pede 22.22+, 24.15+ ou 26)</td></tr><tr><td>Google Chrome</td><td>necessário para o Karma</td></tr><tr><td>Jasmine / Karma</td><td><code>npm ls jasmine-core karma</code> (5.x e 6.x)</td></tr><tr><td>axe-core</td><td><code>npm ls axe-core</code> (4.x)</td></tr></tbody></table><h2>1. Comandos da semana</h2><table><thead><tr><th scope="col">Comando</th><th scope="col">Para quê</th></tr></thead><tbody><tr><td><code>ng test</code></td><td>roda os testes e observa mudanças</td></tr><tr><td><code>ng test --watch=false --browsers=ChromeHeadless</code></td><td>uma execução, sem janela</td></tr><tr><td><code>ng test --coverage</code></td><td>gera a pasta <code>coverage/</code></td></tr><tr><td><code>npm run test:ci</code></td><td>modo esteira (criado na aula 3)</td></tr><tr><td><code>fdescribe</code> / <code>fit</code></td><td>rodar só um grupo (não faça commit)</td></tr><tr><td><code>xdescribe</code> / <code>xit</code></td><td>ignorar temporariamente (anote o motivo)</td></tr></tbody></table><h2>2. Ferramentas</h2><table><thead><tr><th scope="col">Ferramenta</th><th scope="col">Onde</th><th scope="col">Para quê</th></tr></thead><tbody><tr><td>Botão DEBUG do Karma</td><td>janela do Karma</td><td>depurar o teste com F12</td></tr><tr><td>Lighthouse</td><td>F12</td><td>nota de acessibilidade</td></tr><tr><td>axe DevTools</td><td>extensão do Chrome</td><td>violações na página aberta</td></tr><tr><td>Contraste</td><td>F12 → inspecionar a cor</td><td>razão de contraste</td></tr><tr><td>NVDA</td><td>nvaccess.org (gratuito)</td><td>leitor de tela; o Visualizador de Fala mostra o texto</td></tr><tr><td>Narrador</td><td>Ctrl + Windows + Enter</td><td>leitor de tela do Windows</td></tr><tr><td>Angular Language Service</td><td>VS Code</td><td>erros no template</td></tr><tr><td>Error Lens</td><td>VS Code</td><td>erro na própria linha</td></tr></tbody></table><h2>3. Documentação oficial</h2><table><thead><tr><th scope="col">Assunto</th><th scope="col">Endereço</th></tr></thead><tbody><tr><td>Testes no Angular</td><td>angular.dev/guide/testing</td></tr><tr><td>Karma no Angular</td><td>angular.dev/guide/testing/karma</td></tr><tr><td>HTTP em testes</td><td>angular.dev/guide/http/testing</td></tr><tr><td>Rotas em testes</td><td>angular.dev/guide/routing/testing</td></tr><tr><td>Jasmine</td><td>jasmine.github.io</td></tr><tr><td>Testes de NgRx</td><td>ngrx.io/guide/store/testing</td></tr><tr><td>WCAG 2.2</td><td>w3.org/TR/WCAG22</td></tr><tr><td>Padrões ARIA</td><td>w3.org/WAI/ARIA/apg</td></tr><tr><td>axe-core</td><td>github.com/dequelabs/axe-core</td></tr><tr><td>Acessibilidade no Angular</td><td>angular.dev/best-practices/a11y</td></tr></tbody></table><h2>4. Para estudar em vídeo</h2><p>Busque no YouTube e <b>prefira vídeos com legenda revisada e recentes</b>: "Jasmine Karma Angular", "TDD Angular", "HttpTestingController Angular", "acessibilidade web WCAG", "axe-core testes". Muitos usam NgModule e <code>fakeAsync</code>; o nosso projeto é standalone e sem zone.js (use <code>await fixture.whenStable()</code>).</p><h2>5. Glossário</h2><table><thead><tr><th scope="col">Termo</th><th scope="col">Significado</th></tr></thead><tbody><tr><td>spec</td><td>arquivo de teste (<code>*.spec.ts</code>)</td></tr><tr><td>suíte</td><td>grupo de testes (<code>describe</code>)</td></tr><tr><td>matcher</td><td>comparação (<code>toBe</code>, <code>toEqual</code>)</td></tr><tr><td>fixture</td><td>componente montado para teste</td></tr><tr><td>spy</td><td>função falsa que registra chamadas</td></tr><tr><td>mock</td><td>substituto controlado de uma dependência</td></tr><tr><td>cobertura</td><td>quanto do código os testes executaram</td></tr><tr><td>CI</td><td>integração contínua: testes automáticos a cada envio</td></tr><tr><td>WCAG</td><td>diretrizes de acessibilidade para conteúdo web</td></tr><tr><td>ARIA</td><td>atributos que descrevem a interface para tecnologias assistivas</td></tr></tbody></table>
+<footer>Desenvolvimento Front-End [Angular] T1 · SENAI/SC · Semana 8</footer></main></body></html>

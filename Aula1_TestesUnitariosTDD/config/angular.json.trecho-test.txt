@@ -1,0 +1,6 @@
+// angular.json -> projects -> projeto-angular-sctec -> architect
+// Substitua o bloco "test" por este:
+"test": {
+  "builder": "@angular/build:unit-test",
+  "options": { "runner": "karma" }
+}
